@@ -1,0 +1,28 @@
+# LiteLLM gateway config — baked into the image so callbacks work out of the box.
+# Add/override models in the LiteLLM UI (stored in Postgres) or edit this file.
+
+model_list:
+  # Wildcard passthrough: call any model as "<provider>/<model>", e.g.
+  # "anthropic/claude-opus-4-8" or "openai/gpt-4o-mini". Uses the provider
+  # API keys you set as Variables (ANTHROPIC_API_KEY, OPENAI_API_KEY, ...).
+  - model_name: "*"
+    litellm_params:
+      model: "*"
+
+  # Built-in smoke-test model: returns a canned response without any provider
+  # key, and its trace lands in Langfuse — use it to verify the pipeline.
+  - model_name: mock-test
+    litellm_params:
+      model: openai/mock-test
+      api_key: mock
+      mock_response: "Gateway OK — this canned response was routed by LiteLLM and traced in Langfuse."
+
+litellm_settings:
+  # Every request (success and failure) is traced to the bundled Langfuse
+  # via LANGFUSE_HOST / LANGFUSE_PUBLIC_KEY / LANGFUSE_SECRET_KEY variables.
+  success_callback: ["langfuse"]
+  failure_callback: ["langfuse"]
+  drop_params: true
+
+general_settings:
+  store_model_in_db: true
