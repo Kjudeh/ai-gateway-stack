@@ -1,6 +1,6 @@
 # Deploy and Host AI Gateway + Observability (LiteLLM × Langfuse) on Railway
 
-[![Deploy on Railway](https://railway.com/button.svg)](https://railway.com/deploy/ai-gateway-observability-litellm-langfus)
+[![Deploy on Railway](https://railway.com/button.svg)](https://railway.com/deploy/ai-gateway-observability-litellm-langfus?referralCode=qxxcuG)
 
 **One deploy = model gateway + spend tracking + tracing.** Route every LLM call in your company through one OpenAI-compatible endpoint — [LiteLLM](https://github.com/BerriAI/litellm) (30k★) proxies 100+ providers (Anthropic, OpenAI, Gemini, Mistral, Bedrock, …) with virtual keys, budgets, and rate limits — and see every request, latency, cost, and full prompt/response in [Langfuse](https://github.com/langfuse/langfuse) (18k★), the leading open-source LLM observability platform. The two are **pre-wired**: LiteLLM's success and failure callbacks stream straight into your private Langfuse, from the first request.
 
@@ -82,4 +82,4 @@ A gateway is only useful if it's always on and close to everything that calls it
 
 *Built by [Bubbles Studio](https://bubbles.studio) — we build AI automation systems for businesses. Need LLM infrastructure, spend governance, or agents built on top? [Get in touch](https://bubbles.studio).*
 
-*More Bubbles templates: [WhatsApp AI Receptionist](https://railway.com/deploy/whatsapp-ai-receptionist) · [Claude Agent SDK Worker](https://railway.com/deploy/claude-agent-sdk-worker) · [n8n Production Stack](https://railway.com/deploy/n8n-production-stack-queue-mode) · [Postgres S3 Backup](https://railway.com/deploy/sparkling-creation) · [Webhook Inspector](https://railway.com/deploy/webhook-inspector)*
+*More Bubbles templates: [WhatsApp AI Receptionist](https://railway.com/deploy/whatsapp-ai-receptionist?referralCode=qxxcuG) · [Claude Agent SDK Worker](https://railway.com/deploy/claude-agent-sdk-worker?referralCode=qxxcuG) · [n8n Production Stack](https://railway.com/deploy/n8n-production-stack-queue-mode?referralCode=qxxcuG) · [Postgres S3 Backup](https://railway.com/deploy/sparkling-creation?referralCode=qxxcuG) · [Webhook Inspector](https://railway.com/deploy/webhook-inspector?referralCode=qxxcuG)*
